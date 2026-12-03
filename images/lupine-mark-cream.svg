@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16 9 32 48" role="img" aria-label="Lupine">
+  <g fill="#f7f2ec">
+    <g>
+      <ellipse cx="26" cy="53.71" rx="2" ry="6" transform="rotate(-92 26 53.71)"/>
+      <ellipse cx="26.7" cy="50.68" rx="2" ry="6" transform="rotate(-62 26.7 50.68)"/>
+      <ellipse cx="28.82" cy="48.41" rx="2" ry="6" transform="rotate(-32 28.82 48.41)"/>
+      <ellipse cx="35.18" cy="48.41" rx="2" ry="6" transform="rotate(32 35.18 48.41)"/>
+      <ellipse cx="37.3" cy="50.68" rx="2" ry="6" transform="rotate(62 37.3 50.68)"/>
+      <ellipse cx="38" cy="53.71" rx="2" ry="6" transform="rotate(92 38 53.71)"/>
+      <rect x="31" y="13" width="2" height="41" rx="1"/>
+    </g>
+    <ellipse cx="25.7" cy="37.5" rx="5.2" ry="2.7" transform="rotate(-25 25.7 37.5)"/>
+    <ellipse cx="38.3" cy="37.5" rx="5.2" ry="2.7" transform="rotate(25 38.3 37.5)"/>
+    <ellipse cx="26.28" cy="32" rx="4.58" ry="2.38" transform="rotate(-25 26.28 32)"/>
+    <ellipse cx="37.72" cy="32" rx="4.58" ry="2.38" transform="rotate(25 37.72 32)"/>
+    <ellipse cx="26.85" cy="26.8" rx="3.95" ry="2.05" transform="rotate(-25 26.85 26.8)"/>
+    <ellipse cx="37.15" cy="26.8" rx="3.95" ry="2.05" transform="rotate(25 37.15 26.8)"/>
+    <ellipse cx="27.43" cy="22" rx="3.33" ry="1.73" transform="rotate(-25 27.43 22)"/>
+    <ellipse cx="36.57" cy="22" rx="3.33" ry="1.73" transform="rotate(25 36.57 22)"/>
+    <ellipse cx="28" cy="17.6" rx="2.7" ry="1.4" transform="rotate(-25 28 17.6)"/>
+    <ellipse cx="36" cy="17.6" rx="2.7" ry="1.4" transform="rotate(25 36 17.6)"/>
+    <ellipse cx="32" cy="13.4" rx="1.8" ry="2.7"/>
+  </g>
+</svg>
