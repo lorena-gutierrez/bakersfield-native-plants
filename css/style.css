@@ -6,6 +6,7 @@
   --buckwheat: #f7f2ec; /* page background */
   --saltbush: #e6ebe4; /* cards and form sections */
   --walnuthull: #2f2924; /* body text */
+  --goldfields: #fbeec2; /* hero bee glow */
 }
 
 body {
@@ -79,6 +80,42 @@ h3,
   --bs-btn-active-bg: var(--darklupine);
   --bs-btn-active-color: #fff;
   --bs-btn-active-border-color: var(--darklupine);
+}
+
+/* Label above hero heading */
+.heroEyebrow {
+  color: var(--lupine);
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+
+/* Hero heading */
+.heroTitle {
+  font-weight: 600;
+  text-wrap: balance;
+}
+
+/* Hero paragraph */
+.heroLead {
+  max-width: 36em;
+  text-wrap: balance;
+}
+
+/* Hero bee */
+.heroBee {
+  max-width: 320px;
+  transform: scaleX(-1);
+  background: radial-gradient(circle, var(--goldfields) 45%, transparent 70%);
+}
+
+/* Smaller bee on tablets and phones */
+@media (width < 992px) {
+  .heroBee {
+    max-width: 220px;
+  }
 }
 
 /* Lupine for links */
