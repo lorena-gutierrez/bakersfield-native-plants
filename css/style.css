@@ -65,3 +65,12 @@ body {
   --bs-btn-active-color: #fff;
   --bs-btn-active-border-color: var(--darklupine);
 }
+
+/* Lupine for links */
+a {
+  color: var(--lupine);
+}
+
+a:hover {
+  color: var(--darklupine);
+}
