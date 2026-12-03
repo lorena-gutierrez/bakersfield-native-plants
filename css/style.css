@@ -13,7 +13,8 @@
   --darklupine: #5b4790; /* button hover and click, link hover */
   --buckwheat: #f7f2ec; /* page background */
   --saltbush: #e6ebe4; /* cards and form sections */
-  --walnuthull: #2f2924; /* body text */}
+  --walnuthull: #2f2924; /* body text */
+}
 
 body {
   background-color: var(--buckwheat);
@@ -247,15 +248,70 @@ a:hover {
   margin-bottom: -1px; /* overlap the footer by 1px so no gap shows */
 }
 
-/* Grass layer on top of the poppy */
+/* Grass and butterfly layers */
+.footerGrass::before,
 .footerGrass::after {
   content: "";
   position: absolute;
   inset: 0;
-  background-image: url("../images/footer-grass.svg");
   background-repeat: repeat-x;
   background-size: auto 100%;
   pointer-events: none;
+}
+
+/* Grass on top of the poppy */
+.footerGrass::after {
+  background-image: url("../images/footer-grass.svg");
+}
+
+/* Butterflies drift slowly */
+.footerGrass::before {
+  background-image: url("../images/footer-butterflies.svg");
+  background-size: 550px auto;
+  animation: butterfliesDrift 80s linear infinite;
+  z-index: 1;
+}
+
+@keyframes butterfliesDrift {
+  to {
+    background-position-x: -550px;
+  }
+}
+
+/* Paused butterflies */
+.footerGrass.paused::before {
+  animation-play-state: paused;
+}
+
+/* Play and pause button shows on hover */
+.butterflyToggle {
+  color: var(--sage);
+  border-color: var(--sage);
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.footerGrass:hover .butterflyToggle,
+.butterflyToggle:focus-visible {
+  opacity: 1;
+}
+
+/* Always show the button on touch screens */
+@media (hover: none) {
+  .butterflyToggle {
+    opacity: 1;
+  }
+}
+
+/* No drifting for people who prefer less motion */
+@media (prefers-reduced-motion: reduce) {
+  .footerGrass::before {
+    animation: none;
+  }
+
+  .butterflyToggle {
+    display: none;
+  }
 }
 
 /* Footer */
