@@ -104,14 +104,9 @@ h3,
   --bs-btn-active-border-color: var(--darklupine);
 }
 
-/* Label above hero heading */
-.heroEyebrow {
+/* Purple heading for the blooming band */
+.seasonTitle {
   color: var(--lupine);
-  font-size: 0.875rem;
-  font-weight: 600;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  margin-bottom: 0.5rem;
 }
 
 /* Hero heading */
