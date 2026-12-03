@@ -1,3 +1,11 @@
+/* Fraunces font */
+@font-face {
+  font-family: "Fraunces";
+  src: url("../fonts/Fraunces-Variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
 /* Theme colors based on Bakersfield native plants */
 :root {
   --sage: #556b5d; /* navbar, headings and footer */
@@ -19,6 +27,19 @@ h2,
 h3,
 .h4 {
   color: var(--sage);
+}
+
+/* Fraunces for headings and site name */
+h1,
+h2,
+h3,
+.h4,
+.navbar-brand,
+.footerBrand {
+  font-family: "Fraunces", serif;
+  font-variation-settings:
+    "SOFT" 100,
+    "WONK" 1;
 }
 
 .navbar {
