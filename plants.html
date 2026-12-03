@@ -18,6 +18,8 @@
       crossorigin="anonymous"
       defer
     ></script>
+    <script src="js/plants.js" defer></script>
+    <script src="js/directory.js" defer></script>
   </head>
 
   <body class="d-flex flex-column min-vh-100">
@@ -76,6 +78,148 @@
 
     <main class="container py-5 flex-grow-1">
       <h1>Plant Directory</h1>
+      <p class="lead mb-2">
+        417 California native plants that grow in Bakersfield.
+      </p>
+      <p class="small mb-4">
+        Plant info from
+        <a href="https://calscape.org">Calscape</a>, California Native Plant
+        Society. This list only includes plants sold at California nurseries,
+        without cultivars, so Calscape shows more. Some plants are missing
+        details.
+      </p>
+
+      <div class="row g-4">
+        <!-- Search and filters -->
+        <div class="col-lg-3" id="filters">
+          <div class="d-flex gap-2 mb-lg-3">
+            <label for="search" class="visually-hidden">Search plants</label>
+            <input
+              type="search"
+              id="search"
+              form="filterForm"
+              class="form-control"
+              placeholder="Search by name"
+            />
+            <button
+              class="btn btnLupine d-lg-none"
+              type="button"
+              data-bs-toggle="offcanvas"
+              data-bs-target="#filterPanel"
+              aria-controls="filterPanel"
+            >
+              Filters
+            </button>
+          </div>
+
+          <!-- Offcanvas adapted from https://getbootstrap.com/docs/5.3/components/offcanvas/ -->
+          <div
+            class="offcanvas-lg offcanvas-start filterPanel"
+            tabindex="-1"
+            id="filterPanel"
+            aria-labelledby="filterTitle"
+          >
+            <div class="offcanvas-header">
+              <h2 class="offcanvas-title h5" id="filterTitle">Filters</h2>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="offcanvas"
+                data-bs-target="#filterPanel"
+                aria-label="Close"
+              ></button>
+            </div>
+
+            <div class="offcanvas-body">
+              <form id="filterForm" class="w-100">
+                <label for="type" class="form-label small fw-semibold">Plant type</label>
+                <select id="type" class="form-select mb-3" data-field="plantType">
+                  <option value="">Any</option>
+                  <option value="Tree">Tree</option>
+                  <option value="Shrub">Shrub</option>
+                  <option value="Perennial herb">Perennial</option>
+                  <option value="Annual herb">Annual</option>
+                  <option value="Grass">Grass</option>
+                  <option value="Geophyte">Bulb</option>
+                  <option value="Fern">Fern</option>
+                  <option value="Succulent">Succulent</option>
+                  <option value="Vine">Vine</option>
+                </select>
+
+                <label for="size" class="form-label small fw-semibold">Size</label>
+                <select id="size" class="form-select mb-3">
+                  <option value="">Any</option>
+                  <option value="small">Small, up to 2 ft</option>
+                  <option value="medium">Medium, 2 to 6 ft</option>
+                  <option value="large">Large, over 6 ft</option>
+                </select>
+
+                <label for="water" class="form-label small fw-semibold">Water</label>
+                <select id="water" class="form-select mb-3" data-field="waterNeeds">
+                  <option value="">Any</option>
+                  <option value="Extremely Low">Extremely low</option>
+                  <option value="Very Low">Very low</option>
+                  <option value="Low">Low</option>
+                  <option value="Moderate">Moderate</option>
+                  <option value="High">High</option>
+                </select>
+
+                <label for="sun" class="form-label small fw-semibold">Sun</label>
+                <select id="sun" class="form-select mb-3" data-field="sunNeeds">
+                  <option value="">Any</option>
+                  <option value="Full Sun">Full sun</option>
+                  <option value="Partial Shade">Partial shade</option>
+                  <option value="Deep Shade">Deep shade</option>
+                </select>
+
+                <label for="wildlife" class="form-label small fw-semibold">Wildlife</label>
+                <select id="wildlife" class="form-select mb-3" data-field="wildlife">
+                  <option value="">Any</option>
+                  <option value="Bees">Bees</option>
+                  <option value="Butterflies">Butterflies</option>
+                  <option value="Caterpillars">Caterpillars</option>
+                  <option value="Hummingbirds">Hummingbirds</option>
+                  <option value="Birds">Birds</option>
+                  <option value="Bats">Bats</option>
+                </select>
+
+                <label for="season" class="form-label small fw-semibold">Blooms in</label>
+                <select id="season" class="form-select mb-3" data-field="bloomSeasons">
+                  <option value="">Any</option>
+                  <option value="Winter">Winter</option>
+                  <option value="Spring">Spring</option>
+                  <option value="Summer">Summer</option>
+                  <option value="Fall">Fall</option>
+                </select>
+
+                <label for="color" class="form-label small fw-semibold">Flower color</label>
+                <select id="color" class="form-select mb-3" data-field="flowerColors">
+                  <option value="">Any</option>
+                  <option value="Purple">Purple</option>
+                  <option value="Lavender">Lavender</option>
+                  <option value="Blue">Blue</option>
+                  <option value="Pink">Pink</option>
+                  <option value="Red">Red</option>
+                  <option value="Orange">Orange</option>
+                  <option value="Yellow">Yellow</option>
+                  <option value="Cream">Cream</option>
+                  <option value="White">White</option>
+                  <option value="Green">Green</option>
+                  <option value="Brown">Brown</option>
+                </select>
+
+                <button type="reset" class="btn btn-link clearFilters p-0">Clear filters</button>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <!-- Plant cards -->
+        <div class="col-lg-9">
+          <p id="plantCount" class="mb-3">417 plants</p>
+          <div class="row g-4" id="plantList"></div>
+        </div>
+      </div>
     </main>
 
     <footer class="pt-5 pb-4">

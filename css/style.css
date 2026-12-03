@@ -248,6 +248,18 @@ a:hover {
   background-color: var(--saltbush);
 }
 
+/* Filter panel background on phones */
+.filterPanel {
+  --bs-offcanvas-bg: var(--buckwheat);
+}
+
+/* Lupine clear filters link */
+.clearFilters {
+  --bs-btn-color: var(--lupine);
+  --bs-btn-hover-color: var(--darklupine);
+  --bs-btn-active-color: var(--darklupine);
+}
+
 /* Grass strip that repeats across the page and blends into the footer */
 .footerGrass {
   position: relative;
