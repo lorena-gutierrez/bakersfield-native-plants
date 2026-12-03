@@ -13,9 +13,7 @@
   --darklupine: #5b4790; /* button hover and click, link hover */
   --buckwheat: #f7f2ec; /* page background */
   --saltbush: #e6ebe4; /* cards and form sections */
-  --walnuthull: #2f2924; /* body text */
-  --goldfields: #fbeec2; /* hero bee glow */
-}
+  --walnuthull: #2f2924; /* body text */}
 
 body {
   background-color: var(--buckwheat);
@@ -131,7 +129,6 @@ h3,
 .heroBee {
   max-width: 320px;
   transform: scaleX(-1);
-  background: radial-gradient(circle, var(--goldfields) 45%, transparent 70%);
 }
 
 /* Smaller bee on tablets and phones */
