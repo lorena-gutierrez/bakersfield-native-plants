@@ -152,6 +152,7 @@ a:hover {
 .featureCard {
   background-color: var(--saltbush);
   color: var(--walnuthull);
+  border: 1px solid var(--sage);
   transition:
     transform 0.2s,
     box-shadow 0.2s;
@@ -169,6 +170,16 @@ a:hover {
   .featureCard:focus-within {
     transform: none;
   }
+}
+
+/* Card links */
+.featureCard a {
+  text-decoration: none;
+}
+
+.featureCard:hover a,
+.featureCard:focus-within a {
+  text-decoration: underline;
 }
 
 /* Grass strip that repeats across the page and blends into the footer */
