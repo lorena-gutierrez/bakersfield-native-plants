@@ -23,6 +23,8 @@ Western Poison Oak and Bakersfield Cactus were removed. Poison oak causes skin r
 
 Toxicity classes from the University of California's [Safe and Poisonous Garden Plants](https://ucanr.edu/sites/poisonous_safe_plants/) list. Sacred Datura is classified using the U.S. Forest Service.
 
+Wildflower watercolors by [Finedigitalarts](https://www.etsy.com/shop/Finedigitalarts) on Etsy.
+
 Meadow illustration by callmetak, designed by [Magnific](https://www.magnific.com). Bumble bee from [Vecteezy](https://www.vecteezy.com/free-vector/bumble-bee). California poppy illustration by ArtLabInfinite on Etsy.
 
 Headings use [Fraunces](https://fonts.google.com/specimen/Fraunces), under the SIL Open Font License.

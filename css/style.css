@@ -176,8 +176,12 @@ a:hover {
 .photoCard {
   min-height: 24rem;
   background-color: var(--saltbush);
-  background-size: cover;
-  background-position: top;
+  background-size: auto 85%;
+  background-repeat: no-repeat;
+  background-position:
+    10% 2rem,
+    center top,
+    90% 2rem;
 }
 
 /* Text panel on the photo */
@@ -334,6 +338,12 @@ footer a {
 
 footer a:hover {
   color: #fff;
+}
+
+/* Marigolds between footer credits */
+.footerFlower {
+  vertical-align: -2px;
+  margin: 0 0.15em;
 }
 
 /* Footer site name */
