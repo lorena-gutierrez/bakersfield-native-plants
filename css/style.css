@@ -217,9 +217,6 @@ a:hover {
 
 /* Poppy in the meadow */
 .grassPoppy {
-  position: absolute;
-  bottom: 0;
-  left: 150px;
   width: 150px;
   height: auto;
 }
