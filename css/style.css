@@ -2,14 +2,15 @@
 :root {
   --sage: #556b5d; /* navbar and headings */
   --lupine: #6e58a8; /* buttons and links */
+  --darklupine: #5b4790; /* button hover and click */
   --buckwheat: #f7f2ec; /* page background */
   --saltbush: #e6ebe4; /* cards and form sections */
-  --walnut-hull: #2f2924; /* body text */
+  --walnuthull: #2f2924; /* body text */
 }
 
 body {
   background-color: var(--buckwheat);
-  color: var(--walnut-hull);
+  color: var(--walnuthull);
 }
 
 .navbar {
@@ -52,4 +53,15 @@ body {
 /* Keep the current page bright when it's the one being hovered */
 .navbar-nav .nav-link.active:hover {
   color: var(--bs-navbar-hover-color);
+}
+
+/* Lupine button for call to action */
+.btnLupine {
+  --bs-btn-bg: var(--lupine);
+  --bs-btn-color: #fff;
+  --bs-btn-hover-bg: var(--darklupine);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-active-bg: var(--darklupine);
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-border-color: var(--darklupine);
 }
