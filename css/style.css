@@ -172,37 +172,45 @@ a:hover {
   color: var(--darklupine);
 }
 
-/* Cards lift and get a soft shadow on hover */
-.featureCard {
+/* Photo cards inspired by https://www.youtube.com/watch?v=Q8BamnhOmWc */
+.photoCard {
+  min-height: 24rem;
   background-color: var(--saltbush);
-  color: var(--walnuthull);
-  border: 1px solid var(--sage);
-  transition:
-    transform 0.2s,
-    box-shadow 0.2s;
+  background-size: cover;
+  background-position: top;
 }
 
-.featureCard:hover,
-.featureCard:focus-within {
-  transform: translateY(-4px);
+/* Text panel on the photo */
+.photoCardPanel {
+  margin-bottom: 1rem;
+  background-color: var(--buckwheat);
+  transition:
+    margin 0.3s,
+    box-shadow 0.3s;
+}
+
+/* Panel lifts on hover */
+.photoCard:hover .photoCardPanel,
+.photoCard:focus-within .photoCardPanel {
+  margin-bottom: 2rem;
   box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
 }
 
 /* Keep the shadow but skip the lift for people who prefer less motion */
 @media (prefers-reduced-motion: reduce) {
-  .featureCard:hover,
-  .featureCard:focus-within {
-    transform: none;
+  .photoCard:hover .photoCardPanel,
+  .photoCard:focus-within .photoCardPanel {
+    margin-bottom: 1rem;
   }
 }
 
 /* Card links */
-.featureCard a {
+.photoCard a {
   text-decoration: none;
 }
 
-.featureCard:hover a,
-.featureCard:focus-within a {
+.photoCard:hover a,
+.photoCard:focus-within a {
   text-decoration: underline;
 }
 

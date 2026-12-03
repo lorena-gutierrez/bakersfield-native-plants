@@ -22,3 +22,9 @@ Plant data from [Calscape](https://calscape.org), California Native Plant Societ
 Western Poison Oak and Bakersfield Cactus were removed. Poison oak causes skin rashes, and Bakersfield Cactus is an endangered species that is illegal to possess in California.
 
 Toxicity classes from the University of California's [Safe and Poisonous Garden Plants](https://ucanr.edu/sites/poisonous_safe_plants/) list. Sacred Datura is classified using the U.S. Forest Service.
+
+Meadow illustration by callmetak, designed by [Magnific](https://www.magnific.com). Bumble bee from [Vecteezy](https://www.vecteezy.com/free-vector/bumble-bee). California poppy illustration by ArtLabInfinite on Etsy.
+
+Headings use [Fraunces](https://fonts.google.com/specimen/Fraunces), under the SIL Open Font License.
+
+Card hover effect inspired by Bedimcode's [CSS Card Hover Effects](https://www.youtube.com/watch?v=Q8BamnhOmWc) video.
