@@ -1,0 +1,55 @@
+/* Theme colors based on Bakersfield native plants */
+:root {
+  --sage: #556b5d; /* navbar and headings */
+  --lupine: #6e58a8; /* buttons and links */
+  --buckwheat: #f7f2ec; /* page background */
+  --saltbush: #e6ebe4; /* cards and form sections */
+  --walnut-hull: #2f2924; /* body text */
+}
+
+body {
+  background-color: var(--buckwheat);
+  color: var(--walnut-hull);
+}
+
+.navbar {
+  background-color: var(--sage);
+}
+
+/* Raise navbar link contrast */
+.navbar[data-bs-theme="dark"] {
+  --bs-navbar-color: rgba(255, 255, 255, 0.85);
+  --bs-navbar-hover-color: #fff;
+}
+
+/* Dim the other links while one is hovered or focused */
+.navbar-nav:hover,
+.navbar-nav:focus-within {
+  --bs-nav-link-color: rgba(255, 255, 255, 0.55);
+  --bs-navbar-active-color: rgba(255, 255, 255, 0.55);
+}
+
+/* Underline the hovered link and the current page */
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  text-decoration: underline;
+  text-decoration-color: var(--buckwheat);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+}
+
+/* Mark the current page nav item with weight, not color alone */
+.navbar .nav-link.active {
+  font-weight: 600;
+}
+
+/* Hide the current page's underline while another link is hovered or focused */
+.navbar-nav:hover .nav-link.active:not(:hover),
+.navbar-nav:focus-within .nav-link.active:not(:focus) {
+  text-decoration: none;
+}
+
+/* Keep the current page bright when it's the one being hovered */
+.navbar-nav .nav-link.active:hover {
+  color: var(--bs-navbar-hover-color);
+}
