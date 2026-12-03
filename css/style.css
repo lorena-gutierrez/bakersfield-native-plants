@@ -13,6 +13,12 @@ body {
   color: var(--walnuthull);
 }
 
+h1,
+h2,
+h3 {
+  color: var(--sage);
+}
+
 .navbar {
   background-color: var(--sage);
 }
@@ -73,4 +79,48 @@ a {
 
 a:hover {
   color: var(--darklupine);
+}
+
+/* Grass strip that repeats across the page and blends into the footer */
+.footerGrass {
+  height: 180px;
+  background-image: url("../images/footer-grass.svg");
+  background-repeat: repeat-x;
+  background-size: auto 100%;
+  margin-bottom: -1px; /* overlap the footer by 1px so no gap shows */
+}
+
+/* Footer */
+footer {
+  background-color: var(--sage);
+  color: #fff;
+}
+
+footer a {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+footer a:hover {
+  color: #fff;
+}
+
+/* Footer site name */
+.footerBrand {
+  font-size: 1.25rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* Small uppercase labels above each link group */
+.footerLabel {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.5rem;
+}
+
+/* Space between footer links */
+footer li {
+  margin-bottom: 0.4rem;
 }
