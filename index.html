@@ -19,6 +19,7 @@
       defer
     ></script>
   </head>
+
   <body class="d-flex flex-column min-vh-100">
     <header class="sticky-top">
       <!-- Navbar adapted from https://getbootstrap.com/docs/5.3/components/navbar/ -->
@@ -144,7 +145,50 @@
       </section>
     </main>
 
-    <div class="footerGrass"></div>
+    <!-- Blooming this season -->
+    <section class="seasonBand py-5">
+      <div class="container">
+        <p class="heroEyebrow">Blooming this winter</p>
+        <h2 class="mb-4">What's flowering now</h2>
+        <div class="row g-4">
+          <div class="col-sm-6 col-lg-3">
+            <article class="card plantCard h-100 rounded-4">
+              <div class="card-body p-4 d-flex flex-column">
+                <h3 class="h5 mb-0">Carmel Ceanothus</h3>
+                <p class="fst-italic small mb-3">
+                  Ceanothus thyrsiflorus var. griseus
+                </p>
+                <ul class="list-unstyled small mb-3">
+                  <li class="d-flex align-items-center gap-2">
+                    <span
+                      class="colorDot"
+                      style="background-color: cornflowerblue"
+                    ></span>
+                    Blue
+                  </li>
+                </ul>
+                <ul
+                  class="list-unstyled d-flex flex-wrap gap-2 small mb-0 mt-auto"
+                >
+                  <li class="plantTag rounded-pill px-2 py-1">Low water</li>
+                  <li class="plantTag rounded-pill px-2 py-1">Partial shade</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="footerGrass">
+      <img
+        src="images/california-poppy.webp"
+        alt=""
+        class="grassPoppy"
+        width="666"
+        height="700"
+      />
+    </div>
 
     <footer class="pt-5 pb-4">
       <div class="container">
