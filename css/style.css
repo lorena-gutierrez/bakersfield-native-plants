@@ -141,6 +141,30 @@ h3,
   }
 }
 
+/* Bee gently floats */
+@keyframes beeFloat {
+  0%,
+  100% {
+    translate: 0 0;
+    rotate: 0deg;
+  }
+  50% {
+    translate: 0 -16px;
+    rotate: -3deg;
+  }
+}
+
+.heroBee {
+  animation: beeFloat 4s ease-in-out infinite;
+}
+
+/* No floating for people who prefer less motion */
+@media (prefers-reduced-motion: reduce) {
+  .heroBee {
+    animation: none;
+  }
+}
+
 /* Lupine for links */
 a {
   color: var(--lupine);
@@ -184,13 +208,60 @@ a:hover {
   text-decoration: underline;
 }
 
+/* Blooming this season band */
+.seasonBand {
+  background-color: var(--saltbush);
+}
+
+/* Meadow grows out of the band */
+.seasonBand + .footerGrass {
+  background-color: var(--saltbush);
+}
+
+/* Poppy in the meadow */
+.grassPoppy {
+  position: absolute;
+  bottom: 0;
+  left: 150px;
+  width: 150px;
+  height: auto;
+}
+
+/* Plant cards */
+.plantCard {
+  background-color: var(--buckwheat);
+  border: 1px solid var(--sage);
+}
+
+/* Flower color dots */
+.colorDot {
+  width: 1rem;
+  height: 1rem;
+  border-radius: 50%;
+  border: 1px solid var(--sage);
+}
+
+/* Water and sun tags */
+.plantTag {
+  background-color: var(--saltbush);
+}
+
 /* Grass strip that repeats across the page and blends into the footer */
 .footerGrass {
+  position: relative;
   height: 180px;
+  margin-bottom: -1px; /* overlap the footer by 1px so no gap shows */
+}
+
+/* Grass layer on top of the poppy */
+.footerGrass::after {
+  content: "";
+  position: absolute;
+  inset: 0;
   background-image: url("../images/footer-grass.svg");
   background-repeat: repeat-x;
   background-size: auto 100%;
-  margin-bottom: -1px; /* overlap the footer by 1px so no gap shows */
+  pointer-events: none;
 }
 
 /* Footer */
